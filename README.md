@@ -118,3 +118,4 @@ jupyter notebook notebooks/hr_attrition_compensation_optimizer_pipeline.ipynb
 
 
 <!-- Last Maintenance Audit: 2026-11-30 -->
+<!-- Audit Sync: 09:02:07.443501 #15 -->
